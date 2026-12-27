@@ -42,7 +42,7 @@ def main():
     p.add_argument("budget", type=Path, help="예산 CSV(부서,계정,예산)")
     p.add_argument("actual", type=Path, help="실적 CSV(일자,부서,계정,금액)")
     p.add_argument("--until", help="이 날짜(YYYY-MM-DD)까지의 실적만")
-    p.add_argument("--warn", type=float, default=90, help="주의 표시 집행률(%)")
+    p.add_argument("--warn", type=float, default=90, help="주의 표시 집행률(%%)")
     p.add_argument("-o", "--output", type=Path, default=Path("output/budget_vs_actual.csv"))
     a = p.parse_args()
 

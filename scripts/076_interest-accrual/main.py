@@ -46,7 +46,7 @@ def year_fraction(d1, d2, basis):
 
 def main():
     p = argparse.ArgumentParser(description="기간 이자(경과이자) 계산")
-    p.add_argument("input", type=Path, help="CSV(계약번호,원금,연이율(%),시작일,만기일,방식)")
+    p.add_argument("input", type=Path, help="CSV(계약번호,원금,연이율(%%),시작일,만기일,방식)")
     p.add_argument("--as-of", help="이 날짜까지의 경과이자(YYYY-MM-DD). 없으면 만기까지")
     p.add_argument("-o", "--output", type=Path, default=Path("output/interest.csv"))
     a = p.parse_args()

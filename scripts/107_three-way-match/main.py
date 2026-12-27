@@ -35,7 +35,7 @@ def main():
     p.add_argument("po", type=Path, help="발주 CSV(발주번호,품목코드,발주수량,발주단가)")
     p.add_argument("gr", type=Path, help="입고 CSV(발주번호,품목코드,입고수량)")
     p.add_argument("inv", type=Path, help="청구 CSV(발주번호,품목코드,청구수량,청구단가)")
-    p.add_argument("--price-tol", type=float, default=0.0, help="단가 허용오차 %")
+    p.add_argument("--price-tol", type=float, default=0.0, help="단가 허용오차 %%")
     p.add_argument("-o", "--output", type=Path, default=Path("output/three_way_match.csv"))
     a = p.parse_args()
 

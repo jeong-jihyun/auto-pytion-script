@@ -21,7 +21,7 @@ def num(v):
 
 def main():
     ap = argparse.ArgumentParser(description="보유 종목 손절·익절 기준 도달 점검")
-    ap.add_argument("holdings", help="보유 CSV (종목코드,종목명,수량,매입가,손절%,익절%,목표가)")
+    ap.add_argument("holdings", help="보유 CSV (종목코드,종목명,수량,매입가,손절%%,익절%%,목표가)")
     ap.add_argument("prices", help="가격 CSV (종목코드,현재가)")
     ap.add_argument("--stop", type=float, default=-10.0, help="기본 손절 %% (기본 -10)")
     ap.add_argument("--take", type=float, default=20.0, help="기본 익절 %% (기본 20)")

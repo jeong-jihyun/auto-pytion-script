@@ -21,7 +21,7 @@ def main():
     p.add_argument("--supply-col", default="공급가액")
     p.add_argument("--vat-col", default="세액")
     p.add_argument("--total-col", default="합계")
-    p.add_argument("--rate", type=Decimal, default=Decimal("0.10"), help="세율(0.10 = 10%)")
+    p.add_argument("--rate", type=Decimal, default=Decimal("0.10"), help="세율(0.10 = 10%%)")
     p.add_argument("--tolerance", type=Decimal, default=Decimal(0), help="허용 차이(원)")
     p.add_argument("-o", "--output", type=Path, default=Path("output/vat_check.csv"))
     a = p.parse_args()

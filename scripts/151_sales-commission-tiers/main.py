@@ -49,7 +49,7 @@ def calc(amount, tiers, mode):
 def main():
     p = argparse.ArgumentParser(description="구간별 인센티브 계산")
     p.add_argument("sales_csv", help="실적 CSV (담당자, 실적 열)")
-    p.add_argument("tiers_csv", help="구간표 CSV (하한, 요율%)")
+    p.add_argument("tiers_csv", help="구간표 CSV (하한, 요율%%)")
     p.add_argument("--mode", choices=["progressive", "flat"], default="progressive",
                    help="progressive=누진(기본), flat=도달 구간 요율 일괄")
     p.add_argument("--name-col", default="담당자")

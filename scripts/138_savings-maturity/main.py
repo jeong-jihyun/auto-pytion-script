@@ -68,7 +68,7 @@ def main():
     p.add_argument("--kind", choices=["예금", "적금"], help="한 상품 계산 시: 예금(한 번에) / 적금(매달)")
     p.add_argument("--method", choices=["단리", "월복리"], default="단리")
     p.add_argument("--amount", help="예금은 원금, 적금은 월 납입액(원)")
-    p.add_argument("--rate", type=float, help="연이율(%)")
+    p.add_argument("--rate", type=float, help="연이율(%%)")
     p.add_argument("--months", type=int, help="기간(개월)")
     p.add_argument("--tax", default="일반", help="일반/세금우대/비과세 또는 세율 숫자(%%)")
     p.add_argument("-o", "--output", type=Path, default=Path("output/savings_compare.csv"))

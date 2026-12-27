@@ -27,7 +27,7 @@ def to_num(v, name, code):
 
 def main():
     ap = argparse.ArgumentParser(description="WBS 가중 공정률 계산")
-    ap.add_argument("input", help="WBS CSV (WBS,작업명,가중치,계획%,실적%,담당)")
+    ap.add_argument("input", help="WBS CSV (WBS,작업명,가중치,계획%%,실적%%,담당)")
     ap.add_argument("--late-gap", type=float, default=5.0, help="계획-실적 차이가 이 값 이상이면 지연 (기본 5%%p)")
     ap.add_argument("--output", default="output/wbs_progress.md")
     args = ap.parse_args()

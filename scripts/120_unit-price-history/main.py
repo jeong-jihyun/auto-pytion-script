@@ -25,7 +25,7 @@ def r2(x):
 def main():
     p = argparse.ArgumentParser(description="품목별 구매 단가 이력·급등 경고")
     p.add_argument("purchases", type=Path, help="CSV(일자,품목,거래처,수량,단가)")
-    p.add_argument("--threshold", type=Decimal, default=Decimal("10"), help="직전 대비 이 % 이상 변하면 표시(기본 10)")
+    p.add_argument("--threshold", type=Decimal, default=Decimal("10"), help="직전 대비 이 %% 이상 변하면 표시(기본 10)")
     p.add_argument("-o", "--outdir", type=Path, default=Path("output"))
     a = p.parse_args()
 

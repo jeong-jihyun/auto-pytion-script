@@ -21,11 +21,11 @@ def num(x):
 
 def main():
     p = argparse.ArgumentParser(description="목표 비중 리밸런싱 수량 계산")
-    p.add_argument("holdings", type=Path, help="CSV(종목,보유수량,현재가,목표비중%)")
+    p.add_argument("holdings", type=Path, help="CSV(종목,보유수량,현재가,목표비중%%)")
     p.add_argument("--cash", type=float, default=0, help="현재 현금")
     p.add_argument("--deposit", type=float, default=0, help="이번에 추가로 넣을 돈")
-    p.add_argument("--band", type=float, default=2.0, help="허용 오차(비중 %p). 이내면 거래 안 함")
-    p.add_argument("--fee", type=float, default=0.015, help="수수료율 %(매수·매도 각각)")
+    p.add_argument("--band", type=float, default=2.0, help="허용 오차(비중 %%p). 이내면 거래 안 함")
+    p.add_argument("--fee", type=float, default=0.015, help="수수료율 %%(매수·매도 각각)")
     p.add_argument("-o", "--output", type=Path, default=Path("output/rebalance.csv"))
     a = p.parse_args()
 
